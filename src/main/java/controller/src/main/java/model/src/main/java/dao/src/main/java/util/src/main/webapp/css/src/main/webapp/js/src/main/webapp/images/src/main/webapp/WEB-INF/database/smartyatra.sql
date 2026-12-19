@@ -1,0 +1,2 @@
+-- SmartYatra Database
+-- Database tables will be added here.
